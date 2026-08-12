@@ -1,0 +1,64 @@
+Once upon a time, a small model learned to predict the next character.
+It read stories about cats, dogs, rivers, and stars.
+Every night it practiced: given a few letters, guess what comes next.
+Loss went down slowly. Samples looked strange at first, then a little better.
+This is a tiny custom corpus for the nanogpt-lab phase-4 project.
+Repeat patterns help a tiny network: the cat sat on the mat.
+The dog ran to the park. The river ran to the sea.
+Stars shine at night. Cats sleep at night. Models train at night.
+Once upon a time, a small model learned to predict the next character.
+It read stories about cats, dogs, rivers, and stars.
+Every night it practiced: given a few letters, guess what comes next.
+Loss went down slowly. Samples looked strange at first, then a little better.
+This is a tiny custom corpus for the nanogpt-lab phase-4 project.
+Repeat patterns help a tiny network: the cat sat on the mat.
+The dog ran to the park. The river ran to the sea.
+Stars shine at night. Cats sleep at night. Models train at night.
+Once upon a time, a small model learned to predict the next character.
+It read stories about cats, dogs, rivers, and stars.
+Every night it practiced: given a few letters, guess what comes next.
+Loss went down slowly. Samples looked strange at first, then a little better.
+This is a tiny custom corpus for the nanogpt-lab phase-4 project.
+Repeat patterns help a tiny network: the cat sat on the mat.
+The dog ran to the park. The river ran to the sea.
+Stars shine at night. Cats sleep at night. Models train at night.
+Once upon a time, a small model learned to predict the next character.
+It read stories about cats, dogs, rivers, and stars.
+Every night it practiced: given a few letters, guess what comes next.
+Loss went down slowly. Samples looked strange at first, then a little better.
+This is a tiny custom corpus for the nanogpt-lab phase-4 project.
+Repeat patterns help a tiny network: the cat sat on the mat.
+The dog ran to the park. The river ran to the sea.
+Stars shine at night. Cats sleep at night. Models train at night.
+Once upon a time, a small model learned to predict the next character.
+It read stories about cats, dogs, rivers, and stars.
+Every night it practiced: given a few letters, guess what comes next.
+Loss went down slowly. Samples looked strange at first, then a little better.
+This is a tiny custom corpus for the nanogpt-lab phase-4 project.
+Repeat patterns help a tiny network: the cat sat on the mat.
+The dog ran to the park. The river ran to the sea.
+Stars shine at night. Cats sleep at night. Models train at night.
+Once upon a time, a small model learned to predict the next character.
+It read stories about cats, dogs, rivers, and stars.
+Every night it practiced: given a few letters, guess what comes next.
+Loss went down slowly. Samples looked strange at first, then a little better.
+This is a tiny custom corpus for the nanogpt-lab phase-4 project.
+Repeat patterns help a tiny network: the cat sat on the mat.
+The dog ran to the park. The river ran to the sea.
+Stars shine at night. Cats sleep at night. Models train at night.
+Once upon a time, a small model learned to predict the next character.
+It read stories about cats, dogs, rivers, and stars.
+Every night it practiced: given a few letters, guess what comes next.
+Loss went down slowly. Samples looked strange at first, then a little better.
+This is a tiny custom corpus for the nanogpt-lab phase-4 project.
+Repeat patterns help a tiny network: the cat sat on the mat.
+The dog ran to the park. The river ran to the sea.
+Stars shine at night. Cats sleep at night. Models train at night.
+Once upon a time, a small model learned to predict the next character.
+It read stories about cats, dogs, rivers, and stars.
+Every night it practiced: given a few letters, guess what comes next.
+Loss went down slowly. Samples looked strange at first, then a little better.
+This is a tiny custom corpus for the nanogpt-lab phase-4 project.
+Repeat patterns help a tiny network: the cat sat on the mat.
+The dog ran to the park. The river ran to the sea.
+Stars shine at night. Cats sleep at night. Models train at night.

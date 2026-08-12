@@ -1,0 +1,11 @@
+**/__pycache__/
+**/*.pyc
+.git
+nanoGPT/.git
+out/
+data/
+notes/
+.venv/
+*.md
+.env
+.DS_Store

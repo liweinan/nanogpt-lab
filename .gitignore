@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.idea/
+out/
+*.pt
+.env
+
+# Generated nanoGPT data artifacts (recreated by prepare scripts)
+nanoGPT/data/**/train.bin
+nanoGPT/data/**/val.bin
+nanoGPT/data/**/meta.pkl
+nanoGPT/data/shakespeare_char/input.txt
+nanoGPT/data/my_corpus/

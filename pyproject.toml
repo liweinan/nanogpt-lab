@@ -1,0 +1,32 @@
+[project]
+name = "nanogpt-lab"
+version = "0.1.0"
+description = "Docker + uv lab for learning GPT training with nanoGPT"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "torch",
+    "numpy",
+    "tiktoken",
+    "requests",
+    "tqdm",
+]
+
+[project.optional-dependencies]
+full = [
+    "transformers",
+    "datasets",
+    "wandb",
+]
+
+[tool.uv]
+package = false
+
+# CPU wheels for Linux containers (Apple Silicon Docker = linux/arm64)
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }

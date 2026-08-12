@@ -1,0 +1,30 @@
+services:
+  lab:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        http_proxy: ${CONTAINER_HTTP_PROXY:-http://host.docker.internal:7890}
+        https_proxy: ${CONTAINER_HTTPS_PROXY:-http://host.docker.internal:7890}
+        HTTP_PROXY: ${CONTAINER_HTTP_PROXY:-http://host.docker.internal:7890}
+        HTTPS_PROXY: ${CONTAINER_HTTPS_PROXY:-http://host.docker.internal:7890}
+    image: nanogpt-lab:latest
+    working_dir: /workspace/nanoGPT
+    environment:
+      http_proxy: ${CONTAINER_HTTP_PROXY:-http://host.docker.internal:7890}
+      https_proxy: ${CONTAINER_HTTPS_PROXY:-http://host.docker.internal:7890}
+      HTTP_PROXY: ${CONTAINER_HTTP_PROXY:-http://host.docker.internal:7890}
+      HTTPS_PROXY: ${CONTAINER_HTTPS_PROXY:-http://host.docker.internal:7890}
+      NANOGPT_DEVICE: cpu
+    volumes:
+      - ./nanoGPT:/workspace/nanoGPT
+      - ./data:/workspace/data
+      - ./out:/workspace/out
+      - ./notes:/workspace/notes
+      - ./scripts:/workspace/scripts
+      - ./pyproject.toml:/workspace/pyproject.toml:ro
+      - ./uv.lock:/workspace/uv.lock:ro
+      - ./refs:/workspace/refs:ro
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    command: ["sleep", "infinity"]
